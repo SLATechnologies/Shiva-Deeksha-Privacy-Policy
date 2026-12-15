@@ -1,9 +1,12 @@
+![alt text](https://github.com/SLATechnologies/Shiva-Deeksha-Privacy-Policy/blob/main/Adithri_Logo_1254x1254.jpeg?raw=true)
 # Shiva-Deeksha-Privacy-Policy
-Privacy Policy – Shiva Deeksha
 
 Last Updated: 15 December 2026
+
 Application Name: Shiva Deeksha
+
 Package Name: com.slatechnologies.shivadeeksha
+
 Developer: SLA Technologies
 
 1. Introduction
