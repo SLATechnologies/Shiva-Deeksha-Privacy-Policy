@@ -1,4 +1,4 @@
-![alt text](https://github.com/SLATechnologies/Shiva-Deeksha-Privacy-Policy/blob/main/Adithri_Logo_1254x1254.jpeg?raw=true)
+![alt text](https://github.com/SLATechnologies/Shiva-Deeksha-Privacy-Policy/blob/main/shivadeeksha_features.png?raw=true)
 # Shiva-Deeksha-Privacy-Policy
 
 Last Updated: 15 December 2026
