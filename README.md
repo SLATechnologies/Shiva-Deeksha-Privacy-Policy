@@ -178,5 +178,7 @@ The latest version will be published at the Privacy Policy URL associated with t
 For privacy-related questions, please contact:
 
 Developer: SLA Technologies
+
 Application: Shiva Deeksha
+
 Email: slatechnologies.apps@gmail.com
